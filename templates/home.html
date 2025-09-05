@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Page</title>
+  <!-- Styles -->
+  <link rel="stylesheet" href="static\home.css" />
+</head>
+<body>
+    <div> Check a number is Even or Odd...</div>
+    <table>
+        <form method = "POST">
+            {% csrf_token %}
+            <tr>
+            <td>Enter Number: </td>
+            </tr>
+            <tr>
+            <td><input name ="num1" value = "{{num1}}"> </td>
+            </tr>
+            <tr>
+            <td><button type="submit">Check even/odd</button> </td>
+            </tr>
+            <tr>
+            <td><input name ="res" value="{{res}}"> </td>
+            </tr>
+        </form>
+    </table>
+</body>
+</html>

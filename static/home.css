@@ -1,0 +1,42 @@
+body{
+    background-color: indianred;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 50px;
+    color: burlywood;
+    margin-top: 200px;
+    margin-left: 330px;
+    margin-right: 340px;
+    
+}
+input{
+    width: 700px;
+    height: 50px;
+    padding-left: 20px;
+}
+div{
+    
+    font-weight: 900;
+    font-size: 60px;
+    width: 1200px;
+    
+
+}
+table{
+    padding-left: 100px;
+    padding-top: 30px;
+}
+button{
+    width: 400px;
+    margin-left:170px ;
+    height: 50px;
+    font-size: 30px;
+    border-radius: 20px;
+    border-top-color:burlywood; 
+    border-bottom-color:burlywood; 
+    border-left-color:burlywood; 
+    border-right-color:burlywood; 
+    border-width: 3px;
+    background-color: indianred;
+    color: burlywood;
+    font-weight: bolder;
+}
